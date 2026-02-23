@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/Lakshanj2701/AF-Lab04/issues"
   },
-  "homepage": "https://github.com/Lakshanj2701/AF-Lab04#readme"
+  "homepage": "https://github.com/Lakshanj2701/AF-Lab04#readme",
+  "dependencies": {
+    "node": "^25.6.1"
+  }
 }
